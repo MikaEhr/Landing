@@ -1,0 +1,41 @@
+.banner {
+	background-color: black;
+	background-image: url(../../images/gsn-logo.png);
+	background-repeat: no-repeat;
+	background-position: center 40px;
+	background-size: 500px auto;
+	color: white;
+	text-align: center;
+	padding: 260px 0 80px;
+}
+
+.banner h1 {
+	font-size: 52px;
+	margin: 0 0 10px;
+}
+
+.banner h2 {
+	font-family: Helvetica, Arial, sans-serif;
+	font-weight: normal;
+	font-size: 22px;
+	margin: 0 0 30px;
+	color: #ccc;
+}
+
+/* Flexbox: puts the two buttons next to each other */
+.banner-buttons {
+	display: flex;
+	justify-content: center;
+	gap: 15px;
+}
+
+/* Small screens: smaller logo and title */
+@media (max-width: 600px) {
+	.banner {
+		background-size: 80% auto;
+		padding: 180px 0 60px;
+	}
+	.banner h1 {
+		font-size: 34px;
+	}
+}

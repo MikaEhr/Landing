@@ -1,0 +1,50 @@
+/* Flexbox: logo left, links right */
+.navbar {
+	background: black;
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
+
+.navbar-inner {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 15px 0;
+}
+
+.navbar-logo {
+	font-family: Impact, "Arial Black", sans-serif;
+	font-size: 28px;
+	color: white;
+	text-decoration: none;
+}
+
+.navbar-links {
+	display: flex;
+	gap: 30px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.navbar-links a {
+	color: white;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+	color: #C0392B;
+}
+
+/* Small screens: smaller gaps so everything fits */
+@media (max-width: 600px) {
+	.navbar-links {
+		gap: 15px;
+		font-size: 14px;
+	}
+	.navbar-logo {
+		font-size: 22px;
+	}
+}

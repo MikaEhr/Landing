@@ -1,0 +1,30 @@
+@import url("components/container.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/section.css");
+@import url("components/features.css");
+@import url("components/card.css");
+@import url("components/about.css");
+@import url("components/avatar.css");
+
+/* Basics for the whole page */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Helvetica, Arial, sans-serif;
+    color: #222;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Impact, "Arial Black", sans-serif;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+}
+
+img {
+    max-width: 100%;
+}

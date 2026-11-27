@@ -1,0 +1,6 @@
+/* Centers the content and limits the width */
+.container {
+	width: 90%;
+	max-width: 1100px;
+	margin: 0 auto;
+}

@@ -1,0 +1,55 @@
+.newsletter {
+	background: #8B1E1E;
+	color: white;
+	padding: 60px 0;
+}
+
+/* Flexbox: text left, form right */
+.newsletter-inner {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 30px;
+}
+
+.newsletter h2 {
+	font-size: 34px;
+	margin: 0;
+}
+
+.newsletter p {
+	margin: 5px 0 0;
+}
+
+.newsletter-form {
+	display: flex;
+	gap: 10px;
+}
+
+.newsletter-form input {
+	padding: 12px 20px;
+	border: none;
+	border-radius: 30px;
+	font-size: 16px;
+	width: 280px;
+}
+
+.newsletter .btn-red {
+	background: black;
+}
+
+.newsletter .btn-red:hover {
+	background: #222;
+}
+
+/* Small screens: email field takes the full width */
+@media (max-width: 600px) {
+	.newsletter-form {
+		width: 100%;
+	}
+	.newsletter-form input {
+		width: 100%;
+		min-width: 0;
+	}
+}

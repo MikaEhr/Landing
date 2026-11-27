@@ -1,0 +1,20 @@
+/* Spacing for every section of the page */
+.section {
+	padding: 80px 0;
+}
+
+.section-grey {
+	background: #F4F5F7;
+}
+
+.section-title {
+	font-size: 40px;
+	text-align: center;
+	margin: 0 0 5px;
+}
+
+.section-subtitle {
+	text-align: center;
+	color: #666;
+	margin: 0 0 50px;
+}

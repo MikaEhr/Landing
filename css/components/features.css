@@ -1,0 +1,27 @@
+/* Grid: 4 columns on big screens, fewer on small screens */
+.features {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 30px;
+}
+
+.feature {
+	text-align: center;
+	padding: 20px;
+}
+
+.feature i {
+	font-size: 40px;
+	color: #8B1E1E;
+	margin-bottom: 10px;
+}
+
+.feature h3 {
+	font-size: 22px;
+	margin: 10px 0;
+}
+
+.feature p {
+	color: #666;
+	margin: 0;
+}

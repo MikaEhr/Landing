@@ -1,0 +1,27 @@
+/* Grid: text left, image right */
+.about {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 60px;
+	align-items: center;
+}
+
+.about .section-title {
+	text-align: left;
+}
+
+.about-text p {
+	color: #555;
+}
+
+.about-image img {
+	border-radius: 12px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* On small screens: image below the text */
+@media (max-width: 800px) {
+	.about {
+		grid-template-columns: 1fr;
+	}
+}

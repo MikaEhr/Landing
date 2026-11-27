@@ -1,0 +1,49 @@
+.footer {
+	background: black;
+	color: #aaa;
+	padding: 50px 0 20px;
+}
+
+/* Grid: 3 columns */
+.footer-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 30px;
+}
+
+.footer h3 {
+	color: white;
+	font-size: 22px;
+	margin: 0 0 10px;
+}
+
+.footer ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.footer a {
+	color: #aaa;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+.footer a:hover {
+	color: white;
+}
+
+/* Flexbox: social icons next to each other */
+.socials {
+	display: flex;
+	gap: 20px;
+	font-size: 24px;
+}
+
+.footer-bottom {
+	text-align: center;
+	border-top: 1px solid #333;
+	margin: 40px 0 0;
+	padding-top: 20px;
+	font-size: 14px;
+}
